@@ -18,16 +18,16 @@
 <a href="https://github.com/SumitChauhan-co">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
- 
+ 
 <a href="https://linkedin.com/in/sumit-chauhan-10679a384">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
- 
+ 
 <a href="https://twitter.com/SUMITCH433">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
 </a>
- 
-<a href="mailto:[chauhan.sumit3012@gmail.com](mailto:chauhan.sumit3012@gmail.com)">
+ 
+<a href="mailto:chauhan.sumit3012@gmail.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
@@ -52,13 +52,13 @@ I build software from the ground up—from **responsive interfaces and secure AP
 
 ### 💻 Technical Focus & Core Values
 
-* ⚙️ **Backend Engineering** — Clean API design, optimized databases, service architecture, and high performance.
-* 🧠 **System Design** — Designing for scalability, reliability, distributed architectures, and fault tolerance.
-* ☁️ **Infrastructure & DevOps** — Containerization with Docker, Linux administration, CI/CD pipelines, and cloud deployments.
-* 🤖 **AI Engineering** — LLM application development, RAG systems, AI integrations, and intelligent automation.
-* 🔐 **Security & Auth** — Implementing OAuth 2.0, OpenID Connect, JWTs, and secure-by-default application flows.
-* 🎨 **Frontend Engineering** — Building with React, TypeScript, state management, and responsive interfaces.
-* 🚀 **Product Engineering** — Shipping complete, production-ready products rather than isolated demos.
+- ⚙️ **Backend Engineering** — Clean API design, optimized databases, service architecture, and high performance.
+- 🧠 **System Design** — Designing for scalability, reliability, distributed architectures, and fault tolerance.
+- ☁️ **Infrastructure & DevOps** — Containerization with Docker, Linux administration, CI/CD pipelines, and cloud deployments.
+- 🤖 **AI Engineering** — LLM application development, RAG systems, AI integrations, and intelligent automation.
+- 🔐 **Security & Auth** — Implementing OAuth 2.0, OpenID Connect, JWTs, and secure-by-default application flows.
+- 🎨 **Frontend Engineering** — Building with React, TypeScript, state management, and responsive interfaces.
+- 🚀 **Product Engineering** — Shipping complete, production-ready products rather than isolated demos.
 
 ---
 
@@ -67,136 +67,50 @@ I build software from the ground up—from **responsive interfaces and secure AP
 ### 💻 Languages
 
 <p align="left">
-
-<a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/></a>
- 
-<a href="https://isocpp.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/></a>
- 
-<a href="https://www.java.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/></a>
- 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/></a>
- 
-<a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript"/></a>
- 
-<a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/></a>
-
+  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/></a>  <a href="https://isocpp.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45" height="45" alt="C++"/></a>  <a href="https://www.java.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/></a>  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/></a>  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript"/></a>  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/></a>
 </p>
 
 ### 🎨 Frontend
 
 <p align="left">
-
-<a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/></a>
- 
-<a href="https://nextjs.org/"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="45" height="45" alt="Next.js"/></a>
- 
-<a href="https://tailwindcss.com/"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="45" height="45" alt="Tailwind CSS"/></a>
- 
-<a href="https://redux.js.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="45" height="45" alt="Redux"/></a>
- 
-<a href="https://vite.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="45" height="45" alt="Vite"/></a>
- 
-<a href="https://www.framer.com/motion/"><img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" width="45" height="45" alt="Framer Motion"/></a>
- 
-<a href="https://reactnative.dev/"><img src="https://reactnative.dev/img/header_logo.svg" width="45" height="45" alt="React Native"/></a>
- 
-<a href="https://getbootstrap.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="45" height="45" alt="Bootstrap"/></a>
-
+  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/></a>  <a href="https://nextjs.org/"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="45" height="45" alt="Next.js"/></a>  <a href="https://tailwindcss.com/"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="45" height="45" alt="Tailwind CSS"/></a>  <a href="https://redux.js.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="45" height="45" alt="Redux"/></a>  <a href="https://vite.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" width="45" height="45" alt="Vite"/></a>  <a href="https://www.framer.com/motion/"><img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" width="45" height="45" alt="Framer Motion"/></a>  <a href="https://reactnative.dev/"><img src="https://reactnative.dev/img/header_logo.svg" width="45" height="45" alt="React Native"/></a>  <a href="https://getbootstrap.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="45" height="45" alt="Bootstrap"/></a>
 </p>
 
 ### ⚙️ Backend & APIs
 
 <p align="left">
-
-<a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/></a>
- 
-<a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="45" height="45" alt="Express.js"/></a>
- 
-<a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="45" height="45" alt="FastAPI"/></a>
- 
-<a href="https://appwrite.io/"><img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" width="45" height="45" alt="Appwrite"/></a>
- 
-<a href="https://graphql.org/"><img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" width="45" height="45" alt="GraphQL"/></a>
-
+  <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/></a>  <a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="45" height="45" alt="Express.js"/></a>  <a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="45" height="45" alt="FastAPI"/></a>  <a href="https://appwrite.io/"><img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" width="45" height="45" alt="Appwrite"/></a>  <a href="https://graphql.org/"><img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" width="45" height="45" alt="GraphQL"/></a>
 </p>
 
 ### 🗄️ Databases & Data
 
 <p align="left">
-
-<a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45" height="45" alt="MongoDB"/></a>
- 
-<a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45" alt="PostgreSQL"/></a>
- 
-<a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45" alt="MySQL"/></a>
- 
-<a href="https://redis.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="45" height="45" alt="Redis"/></a>
-
+  <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="45" height="45" alt="MongoDB"/></a>  <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45" alt="PostgreSQL"/></a>  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="45" height="45" alt="MySQL"/></a>  <a href="https://redis.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="45" height="45" alt="Redis"/></a>
 </p>
 
 ### ☁️ DevOps & Infrastructure
 
 <p align="left">
-
-<a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45" height="45" alt="Docker"/></a>
- 
-<a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/></a>
- 
-<a href="https://kubernetes.io/"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="45" height="45" alt="Kubernetes"/></a>
- 
-<a href="https://nginx.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="45" height="45" alt="Nginx"/></a>
- 
-<a href="https://github.com/features/actions"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="45" height="45" alt="GitHub Actions"/></a>
- 
-<a href="https://vercel.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="45" height="45" alt="Vercel"/></a>
- 
-<a href="https://render.com/"><img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" height="45" alt="Render"/></a>
-
+  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45" height="45" alt="Docker"/></a>  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/></a>  <a href="https://kubernetes.io/"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="45" height="45" alt="Kubernetes"/></a>  <a href="https://nginx.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="45" height="45" alt="Nginx"/></a>  <a href="https://github.com/features/actions"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" width="45" height="45" alt="GitHub Actions"/></a>  <a href="https://vercel.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" width="45" height="45" alt="Vercel"/></a>  <a href="https://render.com/"><img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" height="45" alt="Render"/></a>
 </p>
 
 ### 🔐 Authentication & Security
 
 <p align="left">
-
-<img src="https://img.shields.io/badge/OAuth_2.0-000000?style=for-the-badge&logo=openid&logoColor=white" alt="OAuth 2.0"/>
- 
-<img src="https://img.shields.io/badge/OpenID_Connect-0B5FFF?style=for-the-badge&logo=openid&logoColor=white" alt="OpenID Connect"/>
- 
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-
+  <img src="https://img.shields.io/badge/OAuth_2.0-000000?style=for-the-badge&logo=openid&logoColor=white" alt="OAuth 2.0"/>  <img src="https://img.shields.io/badge/OpenID_Connect-0B5FFF?style=for-the-badge&logo=openid&logoColor=white" alt="OpenID Connect"/>  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 </p>
 
 ### 🤖 AI Integration & Services
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/langchain" height="48" alt="LangChain" /> &nbsp;&nbsp; 
-  <img src="https://cdn.simpleicons.org/langgraph" height="48" alt="LangGraph" /> &nbsp;&nbsp; 
-  <img src="https://cdn.simpleicons.org/openrouter" height="48" alt="OpenRouter" /> &nbsp;&nbsp; 
-  <img src="https://cdn.simpleicons.org/firebase" height="48" alt="Firebase" /> &nbsp;&nbsp; 
-  <img src="https://cdn.simpleicons.org/chartdotjs" height="48" alt="Chart.js" />
+  <img src="https://cdn.simpleicons.org/langchain" height="48" alt="LangChain" />  <img src="https://cdn.simpleicons.org/langgraph" height="48" alt="LangGraph" />  <img src="https://cdn.simpleicons.org/openrouter" height="48" alt="OpenRouter" />  <img src="https://cdn.simpleicons.org/firebase" height="48" alt="Firebase" />  <img src="https://cdn.simpleicons.org/chartdotjs" height="48" alt="Chart.js" />
 </p>
 
 ### 🔧 Developer Tools
 
 <p align="left">
-
-<a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45" height="45" alt="Git"/></a>
- 
-<a href="https://github.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/></a>
- 
-<a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/></a>
- 
-<a href="https://www.gnu.org/software/bash/"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" width="45" height="45" alt="Bash"/></a>
- 
-<a href="https://www.postman.com/"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45" height="45" alt="Postman"/></a>
- 
-<a href="https://www.figma.com/"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="45" height="45" alt="Figma"/></a>
- 
-<a href="https://kafka.apache.org/"><img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" width="45" height="45" alt="Apache Kafka"/></a>
-
+  <a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="45" height="45" alt="Git"/></a>  <a href="https://github.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/></a>  <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="45" height="45" alt="VS Code"/></a>  <a href="https://www.gnu.org/software/bash/"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" width="45" height="45" alt="Bash"/></a>  <a href="https://www.postman.com/"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45" height="45" alt="Postman"/></a>  <a href="https://www.figma.com/"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="45" height="45" alt="Figma"/></a>  <a href="https://kafka.apache.org/"><img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" width="45" height="45" alt="Apache Kafka"/></a>
 </p>
-
----
 
 # `03` — ✨ Featured Work
 
@@ -205,6 +119,53 @@ I build software from the ground up—from **responsive interfaces and secure AP
 </p>
 
 <br />
+
+<!-- LUMINA AI -->
+
+<div align="center">
+
+<a href="https://lumina-ai-inky-eight.vercel.app/">
+  <img src="./assets/images/lumina_ai.webp" width="92%" alt="Lumina AI — Multi-Model AI Workspace & Code Sandbox"/>
+</a>
+
+<br/><br/>
+
+<h2>✨ Lumina AI</h2>
+
+<p>
+  <b>Full-stack multi-model AI workspace and PWA featuring real-time LLM streaming and an in-browser Python & Web sandbox.</b>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
+  <img src="https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square&logo=openrouter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pyodide-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
+</p>
+
+</div>
+
+<div align="center">
+
+<a href="https://lumina-ai-inky-eight.vercel.app/">
+  <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-58A6FF?style=for-the-badge" alt="Live Demo"/>
+</a>
+ 
+<a href="https://github.com/SumitChauhan-co/lumina-ai">
+  <img src="https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github" alt="Source Code"/>
+</a>
+
+</div>
+
+<br/>
+
+---
 
 <!-- LOCUS -->
 
@@ -233,25 +194,12 @@ I build software from the ground up—from **responsive interfaces and secure AP
 
 </div>
 
-### What makes it interesting
-
-```text
-⚡ Live Location
-   └── GPS updates with continuously refreshed user positioning
-
-🔐 Secure Application Flow
-   └── Authentication, protected routes and token handling
-
-🚦 API Protection
-   └── Rate limiting and controlled backend access
-```
-
 <div align="center">
 
 <a href="https://locus-space.vercel.app/">
 <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-58A6FF?style=for-the-badge" />
 </a>
- 
+ 
 <a href="https://github.com/SumitChauhan-co/locus">
 <img src="https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github" />
 </a>
@@ -289,34 +237,12 @@ I build software from the ground up—from **responsive interfaces and secure AP
 
 </div>
 
-### What makes it interesting
-
-```text
-🔑 OAuth 2.0
-   └── Authorization flow implementation
-
-🪪 OpenID Connect
-   └── Identity layer built over OAuth concepts
-
-🎟️ Authorization Codes
-   └── Server-side authorization code lifecycle
-
-🔒 Token Architecture
-   └── Secure token-based authentication
-
-🗄️ Persistent Storage
-   └── PostgreSQL-backed identity infrastructure
-
-🐳 Containerized Backend
-   └── Docker-based deployment workflow
-```
-
 <div align="center">
 
 <a href="https://protoauth.vercel.app/">
 <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-58A6FF?style=for-the-badge" />
 </a>
- 
+ 
 <a href="https://github.com/SumitChauhan-co/protoAuth">
 <img src="https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github" />
 </a>
@@ -355,39 +281,22 @@ I build software from the ground up—from **responsive interfaces and secure AP
 
 </div>
 
-### What makes it interesting
-
-```text
-📊 Live Polling
-   └── Interactive voting and result updates
-
-📈 Analytics
-   └── Visual representation of polling data
-
-🧩 Dynamic Configuration
-   └── Flexible poll creation and setup
-
-🔐 Authentication
-   └── Protected application workflows
-
-🗄️ Persistent Data
-   └── Backend-backed poll and user state
-
-🎨 Responsive Interface
-   └── Designed for desktop and mobile interaction
-```
-
 <div align="center">
 
 <a href="https://choicely-real.vercel.app/">
 <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-58A6FF?style=for-the-badge" />
 </a>
- 
+ 
 <a href="https://github.com/SumitChauhan-co/choicely">
 <img src="https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github" />
 </a>
 
+</div>
+
+<br/>
+
 ---
+
 <!-- RAG Matrix -->
 
 <div align="center">
@@ -398,7 +307,7 @@ I build software from the ground up—from **responsive interfaces and secure AP
 
 <br/><br/>
 
-<h1>🧠 RAG Matrix</h1>
+<h2>🧠 RAG Matrix</h2>
 
 <p>
   <b>Automated evaluation and benchmarking for Retrieval-Augmented Generation systems.</b>
@@ -426,43 +335,13 @@ I build software from the ground up—from **responsive interfaces and secure AP
 
 <br/>
 
-## ⚡ What makes RAG Matrix interesting
-
-```text
-🧪 Automated RAG Evaluation
-   └── Evaluate generated answers against retrieved context
-       using measurable quality metrics.
-
-📊 Multi-Dimensional Benchmarking
-   └── Compare context recall, faithfulness, latency,
-       and other evaluation signals across executions.
-
-🤖 Multi-LLM Evaluation
-   └── Run the same evaluation workflow across different
-       models and providers for meaningful comparison.
-
-📈 Evaluation Analytics
-   └── Turn raw evaluation results into readable metrics,
-       trends, and visual comparisons.
-
-⚙️ Async Execution
-   └── Long-running evaluations execute independently
-       while the interface tracks their progress.
-
-🔔 Real-Time Notifications
-   └── Get notified when an evaluation completes,
-       including browser and mobile notification support.
-```
-
-<br/>
-
 <div align="center">
 
 <a href="https://project-exhibition-delta.vercel.app/">
   <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-58A6FF?style=for-the-badge" alt="Live Demo"/>
 </a>
 
- 
+ 
 
 <a href="https://github.com/SumitChauhan-co/project-exhibition">
   <img src="https://img.shields.io/badge/💻_SOURCE_CODE-181717?style=for-the-badge&logo=github" alt="Source Code"/>
@@ -538,18 +417,18 @@ I'm always interested in **building software, exploring new technologies and col
 
 <br/>
 
-<a href="mailto:[chauhan.sumit3012@gmail.com](mailto:chauhan.sumit3012@gmail.com)">
+<a href="mailto:chauhan.sumit3012@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
- 
+ 
 <a href="https://linkedin.com/in/sumit-chauhan-10679a384">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
- 
+ 
 <a href="https://twitter.com/SUMITCH433">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
 </a>
- 
+ 
 <a href="https://github.com/SumitChauhan-co">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
